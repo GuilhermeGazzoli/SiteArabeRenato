@@ -1,0 +1,113 @@
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Gazzoli Jihad Ltda</title>
+    <link rel="stylesheet" href="style.css">									<!-- pré codigo -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+	
+	<link href="" rel="stylesheet">
+    <style>
+        body {
+            font-family: '', sans-serif;						<!-- troquei a fonte -->
+        }
+    </style>
+	
+</head>
+
+
+
+					<!-- parte de cima, o cabeçalho -->
+<body>
+    <header class="cabeçalho">
+        <div class="logo">Mohamed<span>Soluções</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="produtos.html">Produtos</a></li>				<!--coloquem seus src aqui, mudem de acordo com os nomes -->
+                <li><a href="missao.html">Missão</a></li>					
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+						<!-- parte de cima, onde fica as paginas -->
+						
+						
+						
+						<!-- conteudo central da pagina -->
+						
+						
+                        <section class="centro">
+                            <div class="conteudocentro">
+                                
+                                <!-- imagem da esquerda -->
+                                <div class="coluna-lateral">
+                                    <img src="imagens/imagem1.png" alt="Esquerda" class="img-fluida">
+                                </div>
+                        
+                                <!-- coisas do meio  -->
+                                <div class="coluna-texto">
+                                    <h1>Liderando o futuro</h1>
+                                    <p>Soluções inteligentes para pessoas inteligentes.</p>
+                                    <button id="btnSaibaMais">Conheça Nossos Planos</button>
+                                    
+                                    <div class="img-meio">
+                                        <img src="imagens/chaveiroislamico.png" alt="Centro" class="img-fluida">
+                                    </div>
+                                </div>
+                        
+                                <!-- imagem da direita -->
+                                <div class="coluna-lateral">
+                                    <img src="imagens/comerciante.jpg" alt="Direita" class="img-fluida">
+                                </div>
+                        
+                            </div>
+                        </section>
+						<!-- conteudo central da pagina -->
+						
+						
+						
+
+				<!-- conteudo de baixo da pagina -->
+    <section class="servicos">
+        <h1>Nossos Serviços</h1>
+        <div class="grid-servicos">
+            <div class="card">
+                <h3>Consultoria Religiosa</h3>
+                <p>Nós guiaremos você ao caminho certo.</p>				
+            </div>
+            <div class="card">
+                <h3>Brindes religiosos</h3>
+                <p>Tenha a oportunidade de comprar a sua camiseta e brindes exclusivos nossos.</p>
+            </div>
+            <div class="card">
+                <h3>Consultoria Ecônomica</h3>
+                <p>Nós te guiaremos até o sucesso ecônomico caso o seu Zakat esteja em dia.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; Gazzoli Jihad Ltda</p>
+    </footer>
+				<!-- conteudo de baixo da pagina -->
+				
+				
+	
+	
+							<!-- Parte do jQuery -->
+    <script>
+        $(document).ready(function() {
+            $('#btnSaibaMais').click(function() {
+                alert("Em breve você verá nossos planos detalhados!");
+                $(this).fadeOut(500).fadeIn(500); 
+            });
+            $('.card').hover(
+                function() { $(this).css('background-color', '#fff3e0'); },
+                function() { $(this).css('background-color', '#fff'); }
+            );
+        });
+    </script>
+							<!-- Parte do jQuery -->
+</body>
+</html>
